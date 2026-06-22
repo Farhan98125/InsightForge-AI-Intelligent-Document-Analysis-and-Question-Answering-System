@@ -295,4 +295,5 @@ GitHub: https://github.com/Farhan98125
 
 ## Acknowledgment
 
-This project is based on and extended from open-source RAG technologies and local LLM ecosystems. Additional customization, deployment configuration, testing, and project adaptation were performed for educational and research purposes.
+Acknowledgment:
+This project is based on and customized from the open-source LocalGPT project.
