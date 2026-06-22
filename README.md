@@ -281,7 +281,7 @@ This project demonstrates practical implementation of:
 
 ## Author
 
-**Farhan Khan**
+**Farhan **
 
 B.Tech Computer Science Engineering
 
@@ -289,7 +289,7 @@ Sharda University
 
 GitHub: https://github.com/Farhan98125
 
-LinkedIn: Add Your LinkedIn Profile
+
 
 ---
 
